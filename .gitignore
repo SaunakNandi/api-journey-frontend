@@ -1,1 +1,42 @@
-node_modules
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+coverage/
+
+# Turborepo cache
+.turbo/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# TypeScript build information
+*.tsbuildinfo
+
+# Deployment
+.vercel/
+
+# Testing artifacts
+playwright-report/
+test-results/
+
+# Editor and operating system
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json

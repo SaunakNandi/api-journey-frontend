@@ -5,7 +5,12 @@
   "main": "index.js",
   "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "check-types": "turbo run check-types",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "keywords": [],
   "author": "",
@@ -18,5 +23,8 @@
     }
   },
   "packageManager": "pnpm@12.31.0",
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
 }
