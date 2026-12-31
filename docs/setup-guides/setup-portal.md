@@ -32,6 +32,10 @@ Build all configured frontend applications:
 
     pnpm build
 
+- pnpm build executes the root build script.
+- That script executes turbo run build.
+- Turborepo finds the workspace packages and runs their configured build tasks according to turbo.json.
+
 ### Lint
 
 Run linting across configured frontend applications:
