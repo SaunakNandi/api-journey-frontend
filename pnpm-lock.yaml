@@ -242,6 +242,9 @@ importers:
 
   apps/portal:
     dependencies:
+      '@api-journey/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@7.29.21)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -276,6 +279,8 @@ importers:
       typescript:
         specifier: ^5
         version: 5.9.3
+
+  packages/ui: {}
 
 packages:
 
